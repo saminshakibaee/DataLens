@@ -2,7 +2,7 @@
 
 **Explore a spreadsheet offline, check data quality and compare prediction models in one Windows app.** DataLens reads CSV, TSV and Excel workbooks. It runs locally in C# and WPF, with no browser, account or Python installation required.
 
-[Run the app](#get-started) · [راهنمای فارسی](docs/README.fa.md) · [Technical guide](docs/technical-guide.md) · [Sample data](examples/retail_orders.csv)
+[**Download for Windows**](https://github.com/saminshakibaee/DataLens/releases/download/v1.1.0/DataLens-Windows-v1.1.0.zip) · [Release notes](https://github.com/saminshakibaee/DataLens/releases/tag/v1.1.0) · [راهنمای فارسی](docs/README.fa.md) · [Technical guide](docs/technical-guide.md) · [Sample data](examples/retail_orders.csv)
 
 ![DataLens showing monthly sales, channel counts and data quality on 1,300 fictional orders](docs/images/overview.png)
 
