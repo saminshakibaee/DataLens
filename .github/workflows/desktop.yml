@@ -1,0 +1,23 @@
+name: Windows desktop
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and verify
+        shell: pwsh
+        run: .\build.ps1 -RunTests
+      - name: Upload the portable application
+        uses: actions/upload-artifact@v4
+        with:
+          name: DataLens-Windows
+          path: dist/DataLens.exe
+          if-no-files-found: error
